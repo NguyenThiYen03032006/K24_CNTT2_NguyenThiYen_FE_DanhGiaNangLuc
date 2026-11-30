@@ -3,4 +3,73 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color: #1f2937;
+  background-color: #eeeeee;
+}
+.header-container {
+  background-color: #d90000;
+  padding: 5px 10px;
+  color: white;
+}
+.container{
+  width: 90%;
+  margin: auto;
+  margin-top: 20px;
+}
+.container-header{
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-add{
+  color: white;
+  background-color: red;
+  height: fit-content;
+  font-size: larger;
+  border: 1px solid;
+  border-radius: 8px;
+  padding: 10px;
+}
+.tableProduct{
+ margin-top: 20px;
+  border-collapse: collapse;
+  text-align: left;
+  width: 100%;
+}
+tr {
+  border: 2px solid #eeeeee;
+  border-radius: 8px;
+}
+th{
+  background-color: #dddddd;
+  padding: 10px 5px;
+}
+td {
+  padding: 10px 5px;
+  background-color: white;
+}
+
+span{
+  border-radius: 5px;
+  padding: 5px;
+}
+.btn-primary{
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  padding: 5px;
+}
+.btn-danger{
+  background-color: white;
+  border: 1px solid #ff4b4b;
+  color: #ff4b4b;
+  border-radius: 5px;
+  padding: 5px;
+  margin-left: 5px;
+}
+
+/* Áp d ng khi màn hình r ng t i đa 600px */
+@media (max-width: 768px) {
+  .cards   { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .row     { display: block; }   /* chi m c dòng, các ph n t x p d c */
 }

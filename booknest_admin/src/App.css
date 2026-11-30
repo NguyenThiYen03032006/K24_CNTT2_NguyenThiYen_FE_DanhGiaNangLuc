@@ -66,7 +66,20 @@ span{
   padding: 5px;
   margin-left: 5px;
 }
-
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: white;
+  border-radius: 5px;
+  width: 500px;
+  padding: 20px;
+  margin: auto;
+}
+form div{
+  display: flex;
+  flex-direction: column;
+}
 /* Áp d ng khi màn hình r ng t i đa 600px */
 @media (max-width: 768px) {
   .cards   { grid-template-columns: 1fr; }

@@ -41,6 +41,7 @@ export default function ProductForm() {
                     <option>Không hoạt động</option>
                 </select>
             </div>
+            <button type="submit">Thêm sản phẩm</button>
         </form>
     )
 }

@@ -1,7 +1,11 @@
 
 export default function ProductForm() {
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+    }
     return (
-        <form>
+        <form onSubmit={handleSubmit}>
             <label>Form Thêm sản phẩm</label>
             <div>
                 <label>Tên sản phẩm</label>
